@@ -1,14 +1,14 @@
 ### 1. Auto-Applied Profile Fields
 - **Notice Period:** Immediate
-- **Expected CTC:** 5-8 LPA
+- **Expected CTC:** 3-8 LPA
 - **Current Location:** Pune, Maharashtra
 - **Open to Relocation:** Yes
 - **GitHub:** https://github.com/harish03b
-- **Portfolio:** 
+- **Portfolio / Live Projects:** (paste your live project links here)
 
 ### 2. Active Rules
 - Skip any job posting that requires 3+ years of mandatory experience.
-- Always mention relevant deployed projects in the drafted email.
+- Always mention my relevant deployed projects in the drafted email.
 
 ### 3. Feasibility & Workarounds
 - ✅ **Skip any job posting that requires 3+ years of mandatory experience.**

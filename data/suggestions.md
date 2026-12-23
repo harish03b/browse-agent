@@ -2,7 +2,7 @@
 
 ## Missing Info / Form Fields
 - Notice Period: Immediate
-- Expected CTC: 5-8 LPA
+- Expected CTC: 3-8 LPA
 - Current Location: Pune, Maharashtra
 - Open to Relocation: Yes
 - GitHub: https://github.com/harish03b
