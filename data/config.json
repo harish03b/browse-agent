@@ -1,0 +1,21 @@
+{
+  "resume_filename":"Harish_Thakre_9209261859.pdf",
+  "target_roles": [
+    "Junior Full Stack Developer",
+    "MERN Stack Developer",
+    "Software Engineer",
+    "React Developer",
+    "Node.js Developer"
+  ],
+  "locations": [
+    "Pune",
+    "Bengaluru",
+    "Mumbai",
+    "Hyderabad",
+    "Ahmedabad",
+    "Remote"
+  ],
+  "hours_old": 24,
+  "min_match_score": 50,
+  "reminder_email": "thakreharish03@gmail.com"
+}
