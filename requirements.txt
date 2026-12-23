@@ -1,0 +1,9 @@
+python-jobspy
+google-genai
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
+pypdf
+beautifulsoup4
+requests
