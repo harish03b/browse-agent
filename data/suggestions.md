@@ -9,5 +9,5 @@
 - Portfolio / Live Projects: (paste your live project links here)
 
 ## Feature & Behavior Suggestions
-- Skip any job posting that requires 3+ years of mandatory experience.
+- Skip any job posting that requires 2+ years of mandatory experience.
 - Always mention my relevant deployed projects in the drafted email.

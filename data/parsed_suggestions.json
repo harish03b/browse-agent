@@ -8,12 +8,12 @@
     "Portfolio / Live Projects": "(paste your live project links here)"
   },
   "active_rules": [
-    "Skip any job posting that requires 3+ years of mandatory experience.",
+    "Skip any job posting that requires 2+ years of mandatory experience.",
     "Always mention relevant deployed projects in the drafted email."
   ],
   "feasibility": [
     {
-      "suggestion": "Skip any job posting that requires 3+ years of mandatory experience.",
+      "suggestion": "Skip any job posting that requires 2+ years of mandatory experience.",
       "possible": true,
       "workaround": ""
     },

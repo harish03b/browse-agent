@@ -161,7 +161,7 @@ Return ONLY valid JSON with this exact schema:
 }}
 
 Scoring Rules:
-- Check the Candidate's Active Rules FIRST. If a job violates a hard rule (e.g., requires 3+ years of mandatory experience), set "should_apply": false and "match_score" below 40.
+- Check the Candidate's Active Rules FIRST. If a job violates a hard rule (e.g., requires 2+ years of mandatory experience), set "should_apply": false and "match_score" below 40.
 - If the job description is missing or very short (e.g., LinkedIn title-only listing), score based on job title, seniority, and location fit.
 
 Candidate's Active Rules:
