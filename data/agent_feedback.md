@@ -4,11 +4,11 @@
 - **Current Location:** Pune, Maharashtra
 - **Open to Relocation:** Yes
 - **GitHub:** https://github.com/harish03b
-- **Portfolio / Live Projects:** (paste your live project links here)
+- **Portfolio / Live Projects:** 
 
 ### 2. Active Rules
-- Skip any job posting that requires 2+ years of mandatory experience.
-- Always mention relevant deployed projects in the drafted email.
+- Skip any job posting that requires 2+ years of mandatory experience
+- Always mention relevant deployed projects in the drafted email
 
 ### 3. Feasibility & Workarounds
 - ✅ **Skip any job posting that requires 2+ years of mandatory experience.**
