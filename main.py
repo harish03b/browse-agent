@@ -271,7 +271,10 @@ def run_pipeline(limit: int | None = None, dry_run: bool = False) -> None:
     gmail_service = None
     if not dry_run:
         print("[3/5] Connecting to Gmail...")
-        gmail_service = get_gmail_service()
+        try:
+            gmail_service = get_gmail_service()
+        except Exception as e:
+            print(f"  Warning: Gmail unavailable ({e}). Continuing without drafts or reminder email.")
     else:
         print("[3/5] Dry-run enabled: skipping Gmail connection.")
 
@@ -351,6 +354,11 @@ def run_pipeline(limit: int | None = None, dry_run: bool = False) -> None:
                             body=draft_data["body"],
                             attachment_path=str(resume_path),
                         )
+                        draft_status = f"Gmail Draft created for {target_email}"
+                    elif not dry_run:
+                        draft_status = f"Gmail unavailable; application match saved for {target_email}"
+                    else:
+                        draft_status = f"Dry-run: Gmail draft preview prepared for {target_email}"
                     drafts_created.append({
                         "title": title,
                         "company": company,
@@ -362,7 +370,7 @@ def run_pipeline(limit: int | None = None, dry_run: bool = False) -> None:
                         "to_email": target_email,
                         "job_url": url,
                     })
-                    print(f"    -> Gmail Draft created for {target_email}")
+                    print(f"    -> {draft_status}")
             else:
                 portal_matches.append({
                     "title": title,
