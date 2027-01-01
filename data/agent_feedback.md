@@ -8,7 +8,7 @@
 
 ### 2. Active Rules
 - Skip any job posting that requires 2+ years of mandatory experience.
-- Always mention my relevant deployed projects in the drafted email.
+- Always mention relevant deployed projects in the drafted email.
 
 ### 3. Feasibility & Workarounds
 - ✅ **Skip any job posting that requires 2+ years of mandatory experience.**
