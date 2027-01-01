@@ -148,6 +148,10 @@ Configure these GitHub Actions secrets:
 
 The workflow installs dependencies, restores secret-backed files, runs the agent, and commits updated job state back to the repository.
 
+If Gmail authorization expires or is revoked, the workflow cannot open an OAuth browser. Run
+`python connectors/gmail_connector.py` locally and complete the Google authorization flow, then
+replace the `GMAIL_TOKEN_JSON` Actions secret with the updated `token.json` contents.
+
 ## Project Files
 
 | Path | Purpose |

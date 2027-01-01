@@ -1,5 +1,6 @@
 import base64
 import mimetypes
+import sys
 from email import encoders
 from email.mime.base import MIMEBase
 from email.mime.multipart import MIMEMultipart
@@ -34,12 +35,14 @@ def get_gmail_service(
             print(f"  Warning: Could not read {token_path} ({e}). Re-authenticating...")
             creds = None
 
+    refresh_error = None
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
             try:
                 creds.refresh(Request())
             except Exception as e:
-                print(f"  Warning: Token refresh failed ({e}). Starting fresh OAuth flow...")
+                print(f"  Warning: Token refresh failed ({e}).")
+                refresh_error = e
                 creds = None
 
         if not creds or not creds.valid:
@@ -47,6 +50,13 @@ def get_gmail_service(
                 raise FileNotFoundError(
                     f"Missing '{credentials_path}'. Download your OAuth client JSON from Google Cloud Console."
                 )
+            if not sys.stdin.isatty():
+                raise RuntimeError(
+                    "Gmail authentication is missing or expired, and this process cannot open an "
+                    "interactive OAuth flow. Run `python connectors/gmail_connector.py` locally, "
+                    "complete Google authorization, then update the GMAIL_TOKEN_JSON GitHub Actions "
+                    "secret with the contents of token.json."
+                ) from refresh_error
             flow = InstalledAppFlow.from_client_secrets_file(str(creds_file), SCOPES)
             creds = flow.run_local_server(port=0)
 
